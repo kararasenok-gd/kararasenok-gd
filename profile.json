@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "login": "kararasenok-gd",
+  "seed": "#5C7CFF",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "buttons",
+    "wave"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "🦆, i'm",
+    "name": "kararasenok_gd",
+    "subtitle": "Dumbass from Russia that do something stupid",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "somewhere,"
+      },
+      {
+        "icon": "calendar_clock",
+        "label": "someday,"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer (maybe)"
+      },
+      {
+        "icon": "pets",
+        "label": "Furry Femboy"
+      },
+      {
+        "icon": "accessible_forward",
+        "label": "Stupid af"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:php",
+            "label": "PHP"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "pets",
+            "label": "Meowing"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "mapget",
+      "e621monitor"
+    ],
+    "overrides": {
+      "e621monitor": {
+        "icon": "18_up_rating",
+        "shape": "clover"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/kararasenok_gd"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://dsc.gg/tazik-fanclub"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/kararasenok_gd"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https:/kararasenok.space/",
+        "style": "filled"
+      }
+    ],
+    "card": false
+  }
+}
