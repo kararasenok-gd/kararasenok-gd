@@ -1,5 +1,5 @@
 {
- "key": "ab90660c",
+ "key": "abbbc72b",
  "stars": 7,
  "contributions": 656,
  "repos": 10,
@@ -119,9 +119,13 @@
    {
     "c": 5,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
