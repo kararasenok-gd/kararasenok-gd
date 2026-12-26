@@ -1,5 +1,5 @@
 {
- "key": "3869ba7e",
+ "key": "6fab1721",
  "stars": 7,
  "contributions": 671,
  "repos": 10,
@@ -134,13 +134,17 @@
    {
     "c": 0,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 0,
   "longest": 8
  },
  "pins": [
