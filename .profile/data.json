@@ -1,5 +1,5 @@
 {
- "key": "efec176",
+ "key": "12b91a20",
  "stars": 7,
  "contributions": 673,
  "repos": 11,
@@ -119,9 +119,13 @@
    {
     "c": 2,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
