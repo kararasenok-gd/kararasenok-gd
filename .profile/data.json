@@ -1,5 +1,5 @@
 {
- "key": "e188fabe",
+ "key": "e1b45bdd",
  "stars": 7,
  "contributions": 681,
  "repos": 11,
@@ -134,9 +134,13 @@
    {
     "c": 7,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
